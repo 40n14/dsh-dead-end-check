@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Dead-end check",
+    "description": "Adds the dead-end-check skill. Ask whether the work is stuck, or whether there is a simpler way, and the model steps back to check its own approach: it collects the goal, the rounds so far and the figure for what is left from your progress record, checks them against six known dead-end patterns, and at the depth you choose counts the remaining work again and proposes ways forward. A script verifies every quote against the record. Nothing is changed; you decide the direction. Needs Python 3.8 or newer.",
+    "detail": "docs/DETAIL.md"
+  }
+}

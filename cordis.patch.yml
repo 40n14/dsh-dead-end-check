@@ -1,0 +1,3 @@
+- insert:
+    - id: dead-end-check
+      name: 'dsh-dead-end-check'
