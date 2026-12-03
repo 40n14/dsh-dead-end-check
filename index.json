@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "title": {
+    "en": "dead-end-check",
+    "zh": "dead-end-check"
+  },
+  "description": {
+    "en": "DeepSeek Harness plugins from the dead-end-check project.",
+    "zh": "dead-end-check 项目的 DeepSeek Harness 插件。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-dead-end-check",
+      "title": {
+        "en": "Dead-end check",
+        "zh": "死胡同检查"
+      },
+      "description": {
+        "en": "Has the model step back and check whether a piece of work is stuck in a dead end, against the progress record. Every quote is verified; nothing is changed; you decide the direction. Needs Python 3.8+.",
+        "zh": "让模型停下来，拿进度记录检查一件活是不是走进了死胡同。每句引文都经核对，什么都不改，往哪走由你定。需要 Python 3.8 以上。"
+      },
+      "icon": "icon.svg",
+      "author": "40n14",
+      "homepage": "https://github.com/40n14/dead-end-check",
+      "repository": {
+        "url": "https://github.com/40n14/dsh-dead-end-check"
+      },
+      "metadata": {
+        "keywords": [
+          "skill",
+          "dead-end",
+          "review",
+          "planning",
+          "agents"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.3.5",
+          "publishTimestamp": 1796263722,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/40n14/dsh-dead-end-check",
+            "commit": "9c0c40b562fcf3ffbf6fe372c1609f8af13666a7"
+          }
+        }
+      ]
+    }
+  ]
+}
